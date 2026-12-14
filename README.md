@@ -11,7 +11,7 @@
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.x-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Root](https://img.shields.io/badge/Root-Not%20required-success)](#)
 
-**[⬇️ Download latest APK](https://github.com/dragony1905/SonicLift/actions/runs/49295306556)** · **[View source](https://github.com/dragony1905/SonicLift/tree/main)** · **[Build history](https://github.com/dragony1905/SonicLift/actions)**
+**[⬇️ DOWNLOAD APK — Direct download](https://github.com/dragony1905/SonicLift/releases/download/latest/app-debug.apk)** · **[View source](https://github.com/dragony1905/SonicLift/tree/main)** · **[Build history](https://github.com/dragony1905/SonicLift/actions)**
 
 </div>
 
@@ -37,12 +37,11 @@ SonicLift is an experimental Android app that explores audio amplification witho
 
 ## 📥 Download and install
 
-1. Open the **[latest successful GitHub Actions run](https://github.com/dragony1905/SonicLift/actions/runs/49295306556)**.
-2. Scroll to **Artifacts** at the bottom of the run page.
-3. Download **SonicLift-debug-apk** and extract the ZIP.
-4. Install the APK on your Android device. Android may ask you to allow installation from that source.
+**[⬇️ Tap here to download the latest APK directly](https://github.com/dragony1905/SonicLift/releases/download/latest/app-debug.apk)**
 
-The Actions artifact is temporary and currently expires after 90 days. A permanent release download will be added when release publishing is configured.
+The link downloads `app-debug.apk` directly. The GitHub Release is automatically updated after each successful build on the main branch.
+
+After downloading, open the APK and follow Android's installation prompts. You may need to allow installation from your browser or file manager.
 
 ## 🛠️ Build from source
 
@@ -76,6 +75,7 @@ app/build/outputs/apk/debug/app-debug.apk
 - [x] Initial Android project
 - [x] Gain control prototype
 - [x] Automated debug APK build
+- [x] Automatic latest-release APK publishing
 - [ ] Test on real devices and document compatibility
 - [ ] Improve gain behavior and add safe output limiting
 - [ ] Publish versioned APK releases
